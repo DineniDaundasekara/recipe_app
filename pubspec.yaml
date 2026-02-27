@@ -1,0 +1,46 @@
+name: flavourflow
+description: A modern food recipe app — MongoDB + Cloudinary backend, Firebase Auth.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase — Auth + Firestore ONLY (no Storage)
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+
+  # HTTP Client — for our Node.js backend
+  http: ^1.1.0
+  dio: ^5.4.0
+
+  # UI & Fonts
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  flutter_rating_bar: ^4.0.1
+  image_picker: ^1.0.7
+
+  # State Management
+  provider: ^6.1.1
+
+  # Utilities
+  shared_preferences: ^2.2.2
+  uuid: ^4.2.2
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/  # directory now exists
